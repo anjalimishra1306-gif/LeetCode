@@ -128,6 +128,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0941-valid-mountain-array](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0941-valid-mountain-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1027-longest-arithmetic-subsequence](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1027-longest-arithmetic-subsequence) |
@@ -170,6 +171,7 @@
 | [0542-01-matrix](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1254-number-of-closed-islands) |
@@ -379,6 +381,7 @@
 | [0542-01-matrix](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1254-number-of-closed-islands) |
