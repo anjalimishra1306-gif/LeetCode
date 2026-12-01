@@ -4,14 +4,15 @@ class Solution {
         int n = grid[0].length;
         int[] dr = {-1, 0, 1, 0};
         int[] dc = {0, 1, 0, -1};
+
+         boolean[][] vis = new boolean[m][n];
+         Queue<int[]> q = new LinkedList<>();
+
         int perimeter = 0;
 
      for (int r = 0; r < m; r++){
       for (int c = 0; c < n; c++){
-        
-        if (grid[r][c] == 1) {
-            boolean[][] vis = new boolean[m][n];
-            Queue<int[]> q = new LinkedList<>();
+         if (grid[r][c] == 1) {
               q.add(new int[]{r, c});
                 vis[r][c] = true;
 
