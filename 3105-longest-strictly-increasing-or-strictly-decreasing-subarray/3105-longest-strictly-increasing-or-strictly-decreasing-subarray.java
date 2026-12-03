@@ -1,8 +1,11 @@
 class Solution {
     public int longestMonotonicSubarray(int[] nums) {
+    
       if (nums == null || nums.length == 0) return 0;
       
-        int maxLen = 1;int incLen = 1;int decLen = 1;
+        int maxLen = 1;
+        int incLen = 1;
+        int decLen = 1;
 
         for (int i = 1; i < nums.length; i++){
             if (nums[i] > nums[i - 1]) {
