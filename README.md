@@ -16,6 +16,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0132-palindrome-partitioning-ii) |
 | [0344-reverse-string](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0383-ransom-note) |
+| [0392-is-subsequence](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0415-add-strings) |
 | [0474-ones-and-zeroes](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
@@ -46,6 +47,7 @@
 | [0338-counting-bits](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0338-counting-bits) |
 | [0354-russian-doll-envelopes](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0368-largest-divisible-subset) |
+| [0392-is-subsequence](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0474-ones-and-zeroes) |
@@ -251,6 +253,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0845-longest-mountain-in-array](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0845-longest-mountain-in-array) |
 | [1048-longest-string-chain](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1048-longest-string-chain) |
