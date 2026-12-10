@@ -87,6 +87,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0044-wildcard-matching) |
+| [0206-reverse-linked-list](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0486-predict-the-winner](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0486-predict-the-winner) |
 ## String Matching
 |  |
@@ -414,4 +415,8 @@
 | [1020-number-of-enclaves](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
