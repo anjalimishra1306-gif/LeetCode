@@ -148,6 +148,7 @@
 | [1626-best-team-with-no-conflicts](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2460-apply-operations-to-an-array](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2460-apply-operations-to-an-array) |
