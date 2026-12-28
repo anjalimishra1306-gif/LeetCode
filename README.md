@@ -239,6 +239,7 @@
 | [0486-predict-the-winner](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/0486-predict-the-winner) |
 | [1006-clumsy-factorial](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1248-count-number-of-nice-subarrays](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
+| [2119-a-number-after-a-double-reversal](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2652-sum-multiples](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2652-sum-multiples) |
 ## Sorting
 |  |
