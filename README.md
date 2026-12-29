@@ -154,6 +154,7 @@
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2460-apply-operations-to-an-array](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Knapsack Problem
@@ -241,6 +242,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [2119-a-number-after-a-double-reversal](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2652-sum-multiples](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2652-sum-multiples) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 ## Sorting
 |  |
 | ------- |
