@@ -243,6 +243,7 @@
 | [2119-a-number-after-a-double-reversal](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2652-sum-multiples](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/2652-sum-multiples) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3536-maximum-product-of-two-digits](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
 |  |
 | ------- |
@@ -253,6 +254,7 @@
 | [1048-longest-string-chain](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1048-longest-string-chain) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
+| [3536-maximum-product-of-two-digits](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anjalimishra1306-gif/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Two Pointers
